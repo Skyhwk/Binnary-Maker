@@ -1,0 +1,44 @@
+{
+  "name": "AccessDoor",
+  "endianness": "little",
+  "fields": [
+    {
+      "name": "ssid",
+      "type": "char",
+      "length": 32
+    },
+    {
+      "name": "password",
+      "type": "char",
+      "length": 32
+    },
+    {
+      "name": "host",
+      "type": "char",
+      "length": 64
+    },
+    {
+      "name": "port",
+      "type": "int32"
+    },
+    {
+      "name": "iddev",
+      "type": "char",
+      "length": 32
+    },
+    {
+      "name": "offsetday",
+      "type": "int32"
+    },
+    {
+      "name": "topic_subscribe",
+      "type": "char",
+      "length": 64
+    },
+    {
+      "name": "topic_publish",
+      "type": "char",
+      "length": 64
+    }
+  ]
+}
